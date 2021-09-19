@@ -5,3 +5,9 @@ laravel installation ----
 3.  db create, db-name(env) 
 4. in terminal composer install
 5.  php artisan serve(run the project)
+
+For cloning a project--
+1. composer install
+2. .env file create from .env.example
+3. database create
+4.
